@@ -1,3 +1,2 @@
 DB 테이블 설계
-
-![](https://user-images.githubusercontent.com/23554779/59965154-4a19d600-9545-11e9-93ca-4c9cfdc87471.png)
+![](https://user-images.githubusercontent.com/23554779/60756433-22903680-a038-11e9-9dda-eaeae16ffd78.png)
